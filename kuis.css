@@ -1,0 +1,26 @@
+body{
+    front-family: Arial, sans-serif;
+    color: rgb(148, 203, 224);
+    background-color: rgb(195, 234, 250);
+}
+#main-header{
+    background-color:  rgb(195, 234, 250);
+    padding: 15px;
+}
+
+form{
+    background-color: white;
+    padding: 30px;
+    
+}
+
+table{
+    width: 100%;
+    text-align: center;
+}
+
+.title{
+    font size: 24px;
+    font-weight: bold;text-align: center;
+    color: white;
+}
